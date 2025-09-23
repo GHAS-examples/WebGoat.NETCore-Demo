@@ -58,6 +58,7 @@ To run `webgoat` image, execute the following command:
 
 ```sh
 docker run --name webgoat webgoat
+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
 ```
 
 Windows containers do not support binding to localhost. To access the website, you need to provide the IP address of your Docker container. To obtain the IP, execute the following command:
@@ -130,6 +131,7 @@ The the WebGoat.NETCore website will be accessible at the URL specified with the
 - Replaced SQL Server Local DB with SQLite database.
 - Added support for running WebGoat in a Linux Docker container.
 - Improved formatting of prices (rounding + removed $ character for consistency)
+
 
 
 
